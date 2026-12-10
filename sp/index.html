@@ -548,8 +548,9 @@ src="https://www.facebook.com/tr?id=1055612456827236&ev=PageView&noscript=1"
 
       <div class="ticket">
         <div class="t1">SEU VOUCHER DO QUIZ</div>
-        <div class="amt" id="tAmt">R$ 250 <small>OFF</small></div>
+        <div class="amt" id="tAmt">LIBERADO <small>&#10003;</small></div>
         <div class="code" id="tCode">GS-0000</div>
+        <div class="until"><b>Descubra o valor do seu voucher com o Gabriel no WhatsApp</b></div>
         <div class="until">V&aacute;lido at&eacute; <b id="tUntil">&hellip;</b></div>
         <div class="clock" id="clock2">30<i>d</i>00<i>h</i>00<i>m</i>00<i>s</i></div>
       </div>
@@ -813,7 +814,7 @@ src="https://www.facebook.com/tr?id=1055612456827236&ev=PageView&noscript=1"
       row('Quando', answers.timing);
 
     var amt = voucherAmount();
-    document.getElementById('tAmt').innerHTML = euro(amt) + ' <small>OFF</small>';
+    document.getElementById('tAmt').innerHTML = 'LIBERADO <small>✓</small>';
     document.getElementById('tCode').textContent = voucherCode();
     refreshDates();
 
@@ -822,10 +823,10 @@ src="https://www.facebook.com/tr?id=1055612456827236&ev=PageView&noscript=1"
     var name = answers.name;
     if (answers.style === 'Realismo'){
       headline.textContent = name.toUpperCase() + ', ISSO É EXATAMENTE O NOSSO FORTE';
-      sub.textContent = "Realismo é o estilo principal do Gabriel, e é exatamente esse tipo de tattoo que ele vem fazer em São Paulo. Peça a sua consulta grátis pelo WhatsApp e a gente garante o seu horário com o voucher de " + euro(amt) + " aplicado.";
+      sub.textContent = "Realismo é o estilo principal do Gabriel, e é exatamente esse tipo de tattoo que ele vem fazer em São Paulo. Peça a sua consulta grátis pelo WhatsApp e descubra com o Gabriel o valor do seu voucher e garanta o seu horário.";
     } else {
       headline.textContent = name.toUpperCase() + ', COMBINA COM O NOSSO TRABALHO';
-      sub.textContent = "Pelo que você contou, vamos adorar fazer esse projeto com você. Peça a sua consulta grátis pelo WhatsApp e respondemos com os horários disponíveis, com o voucher de " + euro(amt) + " aplicado.";
+      sub.textContent = "Pelo que você contou, vamos adorar fazer esse projeto com você. Peça a sua consulta grátis pelo WhatsApp e respondemos com os horários disponíveis e o valor do seu voucher.";
     }
   }
 
@@ -844,9 +845,9 @@ src="https://www.facebook.com/tr?id=1055612456827236&ev=PageView&noscript=1"
       "Referência: " + plain(answers.reference) + "\n" +
       "Investimento: " + plain(answers.budget) + "\n" +
       "Quando: " + plain(answers.timing) + "\n\n" +
-      "Voucher do quiz: " + voucherCode() + " (" + euro(voucherAmount()) + " off), válido até " + fmtDate(deadline, false) + "\n" +
+      "Voucher do quiz: " + voucherCode() + ", válido até " + fmtDate(deadline, false) + "\n" +
       (urlRef ? "Ref: " + urlRef + "\n" : "") +
-      "\nQuero a minha consulta GRÁTIS! Já vou mandar a foto de referência.";
+      "\nQuero a minha consulta GRÁTIS e saber o valor do meu voucher! Já vou mandar a foto de referência.";
     var encoded = encodeURIComponent(msg);
     var url = "https://wa.me/" + CONFIG.waNumber + "?text=" + encoded;
 
